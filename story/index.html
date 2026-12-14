@@ -23,9 +23,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <script src="https://getlaunchlist.com/js/widget.js" defer></script>
 </head>
 <body>
@@ -35,7 +37,7 @@
   <div class="site-nav-inner">
     <a href="/" class="site-logo"><img src="/assets/brand/gia-logo.svg" alt="gia — home" width="44" height="28"></a>
     <div class="site-nav-links">
-      <a href="/" class="site-nav-link">Home</a>
+      <a href="/" class="site-nav-link nav-home">Home</a>
       <a href="/story/" class="site-nav-link" aria-current="page">Our story</a>
       <a href="/businesses/" class="site-nav-link">Businesses</a>
       <a href="/investors/" class="site-nav-link">Investors</a>
@@ -81,16 +83,22 @@
               <div class="tag"><span class="chip">After · 6 months</span></div>
             </div>
           </div>
-          <figcaption>
+          <figcaption class="with-icon">
+            <img class="icon-anim icon-sm" src="/assets/brand/icons/gia-anim-tube-squeeze.svg" alt="" width="48" height="48">
+            <span>
             <span class="h3" style="display:block;">6 months on tretinoin</span>
             <span class="small" style="display:block;">Progress is not looking stellar here. I wish I would've realized sooner.</span>
+            </span>
           </figcaption>
         </figure>
         <figure class="card">
           <img src="/uploads/after-accutane.jpg" alt="My skin after one month on Accutane" width="600" height="800" loading="lazy">
-          <figcaption>
+          <figcaption class="with-icon">
+            <img class="icon-anim icon-sm" src="/assets/brand/icons/gia-anim-pill-spin.svg" alt="" width="48" height="48">
+            <span>
             <span class="h3" style="display:block;">1 month on Accutane</span>
             <span class="small" style="display:block;">One month. That's what actual progress looks like.</span>
+            </span>
           </figcaption>
         </figure>
       </div>
@@ -113,6 +121,7 @@
     </div>
     <div class="container grid-2">
       <div>
+        <img class="icon-anim" src="/assets/brand/icons/gia-anim-clear-skin.svg" alt="" width="80" height="80">
         <p class="label">Early access</p>
         <h2 class="h1" id="waitlist-title">Join the waitlist.</h2>
         <p class="body-lg mt-4 measure">Be first to stop guessing and start knowing. No spam, no newsletter, one email when we open the doors.</p>
