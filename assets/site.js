@@ -61,3 +61,22 @@
 
   paint(0);
 })();
+
+(function () {
+  // Phone nav: the Menu button opens and closes the page list.
+  var nav = document.querySelector(".site-nav");
+  var toggle = nav && nav.querySelector(".nav-toggle");
+  if (!toggle) return;
+  function set(open) {
+    nav.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Menu");
+  }
+  toggle.addEventListener("click", function () { set(!nav.classList.contains("open")); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("open")) { set(false); toggle.focus(); }
+  });
+  nav.querySelectorAll(".site-nav-links a, .btn").forEach(function (a) {
+    a.addEventListener("click", function () { set(false); });
+  });
+})();
