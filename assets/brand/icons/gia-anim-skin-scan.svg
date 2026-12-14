@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Phone scanning a face">
+<title>Phone scanning a face</title>
+<style>
+.sc-s{stroke:#0B2547;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.sc-a{transform-box:fill-box}
+
+.sc-line{animation:sc-line 2.4s ease-in-out infinite alternate}
+.sc-br{animation:sc-br 2.4s ease-in-out infinite alternate}
+@keyframes sc-line{from{transform:translateY(0)}to{transform:translateY(34px)}}
+@keyframes sc-br{from{opacity:.55}to{opacity:1}}
+
+@media (prefers-reduced-motion:reduce){.sc-a{animation:none!important}}
+</style>
+
+<rect class="sc-s" x="24" y="6" width="48" height="84" rx="11" fill="#FFFFFF"/>
+<rect x="42" y="11" width="12" height="3" rx="1.5" fill="#0B2547"/>
+<ellipse class="sc-s" cx="48" cy="46" rx="12" ry="15" fill="#DCEEFF"/>
+<path class="sc-s" d="M43 44v1M53 44v1M44 53q4 3 8 0" fill="none"/>
+<g class="sc-br sc-a" fill="none" stroke="#2390E0" stroke-width="2.5" stroke-linecap="round"><path d="M32 30v-6h6M64 30v-6h-6M32 62v6h6M64 62v6h-6"/></g>
+<rect class="sc-line sc-a" x="30" y="28" width="36" height="3" rx="1.5" fill="#5AB8FF"/>
+<rect x="38" y="76" width="20" height="5" rx="2.5" fill="#A8D8FF"/>
+
+</svg>

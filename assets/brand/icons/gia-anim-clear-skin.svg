@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Happy face with sparkles">
+<title>Happy face with sparkles</title>
+<style>
+.cs-s{stroke:#0B2547;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.cs-a{transform-box:fill-box}
+
+.cs-st{transform-origin:50% 50%;animation:cs-tw 2.4s ease-in-out infinite}
+.cs-st2{animation-delay:.6s}.cs-st3{animation-delay:1.2s}
+@keyframes cs-tw{0%,100%{opacity:.2;transform:scale(.5) rotate(0)}40%{opacity:1;transform:scale(1.1) rotate(25deg)}60%{opacity:1;transform:scale(1) rotate(35deg)}}
+
+@media (prefers-reduced-motion:reduce){.cs-a{animation:none!important}}
+</style>
+
+<circle class="cs-s" cx="44" cy="52" r="30" fill="#DCEEFF"/>
+<path class="cs-s" d="M32 48 q4-4 8 0 M48 48 q4-4 8 0 M34 60 q10 9 20 0" fill="none"/>
+<circle cx="29" cy="57" r="3.5" fill="#A8D8FF"/><circle cx="59" cy="57" r="3.5" fill="#A8D8FF"/>
+<path class="cs-st cs-a" d="M78 14 L80 21 L87 23 L80 25 L78 32 L76 25 L69 23 L76 21 Z" fill="#5AB8FF" stroke="#0B2547" stroke-width="2" stroke-linejoin="round"/>
+<path class="cs-st cs-st2 cs-a" d="M84 46 L85.5 50.5 L90 52 L85.5 53.5 L84 58 L82.5 53.5 L78 52 L82.5 50.5 Z" fill="#A8D8FF" stroke="#0B2547" stroke-width="1.8" stroke-linejoin="round"/>
+<path class="cs-st cs-st3 cs-a" d="M62 6 L63.5 10.5 L68 12 L63.5 13.5 L62 18 L60.5 13.5 L56 12 L60.5 10.5 Z" fill="#FFFFFF" stroke="#0B2547" stroke-width="1.8" stroke-linejoin="round"/>
+
+</svg>

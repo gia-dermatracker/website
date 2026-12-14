@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Camera taking a photo">
+<title>Camera taking a photo</title>
+<style>
+.cm-s{stroke:#0B2547;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.cm-a{transform-box:fill-box}
+
+.cm-btn{animation:cm-btn 2.4s ease-in-out infinite}
+.cm-iris{transform-origin:50% 50%;animation:cm-iris 2.4s ease-in-out infinite}
+.cm-flash{animation:cm-flash 2.4s ease-out infinite}
+.cm-burst{transform-origin:50% 50%;animation:cm-burst 2.4s ease-out infinite}
+@keyframes cm-btn{0%,30%,100%{transform:translateY(0)}20%{transform:translateY(2.5px)}}
+@keyframes cm-iris{0%,18%,40%,100%{transform:scale(1)}26%{transform:scale(.25)}}
+@keyframes cm-flash{0%,20%{fill:#FFFFFF}24%{fill:#FFF6B8}40%,100%{fill:#FFFFFF}}
+@keyframes cm-burst{0%,20%{opacity:0;transform:scale(.6)}25%{opacity:1;transform:scale(1)}42%,100%{opacity:0;transform:scale(1.2)}}
+
+@media (prefers-reduced-motion:reduce){.cm-a{animation:none!important}}
+</style>
+
+<rect class="cm-btn cm-a cm-s" x="62" y="20" width="12" height="7" rx="3" fill="#0B2547"/>
+<rect class="cm-s" x="32" y="20" width="24" height="12" rx="4" fill="#5AB8FF"/>
+<rect class="cm-s" x="10" y="28" width="76" height="50" rx="11" fill="#A8D8FF"/>
+<rect class="cm-flash cm-a cm-s" x="17" y="35" width="11" height="7" rx="2.5" fill="#FFFFFF" stroke-width="2"/>
+<circle class="cm-s" cx="50" cy="54" r="16" fill="#FFFFFF"/>
+<circle class="cm-iris cm-a" cx="50" cy="54" r="9" fill="#2390E0"/>
+<circle cx="46" cy="50" r="2.5" fill="#FFFFFF"/>
+<g class="cm-burst cm-a" stroke="#2390E0" stroke-width="2.5" stroke-linecap="round"><path d="M22 18 l-5-6"/><path d="M14 24 l-8-2"/><path d="M30 14 l0-8"/></g>
+
+</svg>
