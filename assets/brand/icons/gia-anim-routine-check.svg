@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Calendar day checked off">
+<title>Calendar day checked off</title>
+<style>
+.rc-s{stroke:#0B2547;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.rc-a{transform-box:fill-box}
+
+.rc-ck{stroke-dasharray:1;stroke-dashoffset:1;animation:rc-ck 2.6s ease-out infinite}
+.rc-day{transform-origin:50% 50%;animation:rc-day 2.6s ease-out infinite}
+@keyframes rc-ck{0%,20%{stroke-dashoffset:1}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+@keyframes rc-day{0%,15%{transform:scale(0)}28%{transform:scale(1.15)}35%,85%{transform:scale(1)}100%{transform:scale(0)}}
+
+@media (prefers-reduced-motion:reduce){.rc-a{animation:none!important}}
+</style>
+
+<rect class="rc-s" x="14" y="18" width="68" height="64" rx="12" fill="#FFFFFF"/>
+<path class="rc-s" d="M14 38 V30 a12 12 0 0 1 12-12 h44 a12 12 0 0 1 12 12 V38 Z" fill="#5AB8FF"/>
+<rect class="rc-s" x="30" y="10" width="6" height="14" rx="3" fill="#FFFFFF"/>
+<rect class="rc-s" x="60" y="10" width="6" height="14" rx="3" fill="#FFFFFF"/>
+<g fill="#A8D8FF"><circle cx="26" cy="50" r="3"/><circle cx="26" cy="68" r="3"/><circle cx="70" cy="50" r="3"/><circle cx="70" cy="68" r="3"/></g>
+<circle class="rc-day rc-a" cx="48" cy="59" r="15" fill="#DCEEFF"/>
+<path class="rc-ck rc-s" pathLength="1" d="M40 59 l6 6 l11 -12" fill="none" stroke="#2390E0" stroke-width="4"/>
+
+</svg>

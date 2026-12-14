@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Progress chart rising">
+<title>Progress chart rising</title>
+<style>
+.pg-s{stroke:#0B2547;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pg-a{transform-box:fill-box}
+
+.pg-bar{transform-origin:50% 100%;animation:pg-grow 3s ease-out infinite}
+.pg-b2{animation-delay:.12s}.pg-b3{animation-delay:.24s}.pg-b4{animation-delay:.36s}
+.pg-line{stroke-dasharray:1;stroke-dashoffset:1;animation:pg-draw 3s ease-in-out infinite}
+.pg-dot{transform-origin:50% 50%;animation:pg-dot 3s ease-out infinite}
+@keyframes pg-grow{0%{transform:scaleY(0)}30%,85%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes pg-draw{0%,25%{stroke-dashoffset:1}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+@keyframes pg-dot{0%,52%{opacity:0;transform:scale(0)}60%{opacity:1;transform:scale(1.3)}66%,85%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(0)}}
+
+@media (prefers-reduced-motion:reduce){.pg-a{animation:none!important}}
+</style>
+
+<path class="pg-s" d="M14 80 H84" fill="none"/>
+<rect class="pg-bar pg-a pg-s" x="20" y="62" width="11" height="18" rx="3" fill="#A8D8FF" stroke-width="2"/>
+<rect class="pg-bar pg-b2 pg-a pg-s" x="36" y="54" width="11" height="26" rx="3" fill="#A8D8FF" stroke-width="2"/>
+<rect class="pg-bar pg-b3 pg-a pg-s" x="52" y="44" width="11" height="36" rx="3" fill="#A8D8FF" stroke-width="2"/>
+<rect class="pg-bar pg-b4 pg-a pg-s" x="68" y="32" width="11" height="48" rx="3" fill="#5AB8FF" stroke-width="2"/>
+<path class="pg-line pg-s" pathLength="1" d="M25 52 L41 44 L57 34 L73 20" fill="none" stroke="#2390E0" stroke-width="3"/>
+<circle class="pg-dot pg-a" cx="73" cy="20" r="5" fill="#2390E0" stroke="#FFFFFF" stroke-width="2"/>
+
+</svg>

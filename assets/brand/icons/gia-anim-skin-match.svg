@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Two bubbles matching">
+<title>Two bubbles matching</title>
+<style>
+.mt-s{stroke:#0B2547;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.mt-a{transform-box:fill-box}
+
+.mt-l{animation:mt-l 3s ease-in-out infinite}.mt-r{animation:mt-r 3s ease-in-out infinite}
+.mt-ck{stroke-dasharray:1;stroke-dashoffset:1;animation:mt-ck 3s ease-out infinite}
+@keyframes mt-l{0%,10%{transform:translateX(-12px)}40%,85%{transform:translateX(0)}100%{transform:translateX(-12px)}}
+@keyframes mt-r{0%,10%{transform:translateX(12px)}40%,85%{transform:translateX(0)}100%{transform:translateX(12px)}}
+@keyframes mt-ck{0%,42%{stroke-dashoffset:1}58%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+
+@media (prefers-reduced-motion:reduce){.mt-a{animation:none!important}}
+</style>
+
+<g class="mt-l mt-a"><circle class="mt-s" cx="38" cy="48" r="22" fill="#A8D8FF" fill-opacity=".85"/><path d="M26 40 q4-7 11-8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+<g class="mt-r mt-a"><circle class="mt-s" cx="58" cy="48" r="22" fill="#5AB8FF" fill-opacity=".7"/><path d="M46 40 q4-7 11-8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+<path class="mt-ck mt-s" pathLength="1" d="M40 49 l6 6 l11 -12" fill="none" stroke-width="3.5"/>
+
+</svg>
