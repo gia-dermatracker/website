@@ -21,9 +21,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <script src="https://getlaunchlist.com/js/widget.js" defer></script>
 </head>
 <body>
@@ -33,7 +35,7 @@
   <div class="site-nav-inner">
     <a href="/" class="site-logo"><img src="/assets/brand/gia-logo.svg" alt="gia — home" width="44" height="28"></a>
     <div class="site-nav-links">
-      <a href="/" class="site-nav-link" aria-current="page">Home</a>
+      <a href="/" class="site-nav-link nav-home" aria-current="page">Home</a>
       <a href="/story/" class="site-nav-link">Our story</a>
       <a href="/businesses/" class="site-nav-link">Businesses</a>
       <a href="/investors/" class="site-nav-link">Investors</a>
@@ -95,15 +97,11 @@
   </section>
 
   <!-- You get out what you put in -->
-  <section class="section section-sky" aria-labelledby="putin-title">
-    <div class="bubbles" aria-hidden="true">
-      <span class="bubble" style="width:220px; right:-60px; top:-40px;"></span>
-      <span class="bubble" style="width:90px; right:14%; bottom:12%;"></span>
-      <span class="bubble" style="width:140px; left:-50px; bottom:-30px;"></span>
-    </div>
+  <section class="section section-gradient" aria-labelledby="putin-title">
     <div class="container">
       <div class="grid-2" style="align-items:start;">
         <div>
+          <img class="icon-anim" src="/assets/brand/icons/gia-anim-skin-match.svg" alt="" width="80" height="80">
           <p class="label">Your data, your call</p>
           <h2 class="h1" id="putin-title">You get out what you <span class="accent-text">put in</span>.</h2>
         </div>
@@ -127,6 +125,7 @@
   <section class="section section-white" aria-labelledby="get-title">
     <div class="container grid-2">
       <div>
+        <img class="icon-anim" src="/assets/brand/icons/gia-anim-pimple-reducing.svg" alt="" width="80" height="80">
         <h2 class="h1" id="get-title"><span style="color:var(--ink-muted); text-decoration:line-through; text-decoration-thickness:.08em;">What you won't get</span><br>AND what you <span class="accent-text">will</span>.</h2>
         <p class="body-lg mt-4 measure">We actually hate ads and want to use AI for good lol.</p>
       </div>
@@ -141,15 +140,10 @@
   </section>
 
   <!-- Waitlist -->
-  <section id="waitlist" class="section section-sky" aria-labelledby="waitlist-title">
-    <div class="bubbles" aria-hidden="true">
-      <span class="bubble" style="width:260px; left:-80px; top:-60px;"></span>
-      <span class="bubble" style="width:110px; left:38%; bottom:-30px;"></span>
-      <span class="bubble" style="width:70px; right:6%; top:18%;"></span>
-      <span class="bubble" style="width:180px; right:-70px; bottom:-50px;"></span>
-    </div>
+  <section id="waitlist" class="section section-gradient-alt" aria-labelledby="waitlist-title">
     <div class="container grid-2">
       <div>
+        <img class="icon-anim" src="/assets/brand/icons/gia-anim-clear-skin.svg" alt="" width="80" height="80">
         <p class="label">Early access</p>
         <h2 class="h1" id="waitlist-title">Join the waitlist.</h2>
         <p class="body-lg mt-4 measure">Be first to stop guessing and start knowing. No spam, no newsletter, one email when we open the doors.</p>
