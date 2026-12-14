@@ -428,3 +428,7 @@ p { margin: 0; }
   .js .site-nav.open .site-nav-links { display: flex; }
   .site-nav-link { padding: 12px 16px; font-size: 17px; border-radius: var(--radius-sm); }
 }
+
+/* Home headline: bigger than the shared bottom-weighted hero size, most of
+   all on phones (about 47px at 390px wide, 96px on desktop) */
+.motion-hero h1.hero-xl { font-size: clamp(44px, 12vw, 96px); line-height: 1; }
