@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=2026-12-14c">
+<link rel="stylesheet" href="/assets/site.css?v=2026-12-15k">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -53,29 +53,36 @@
 <main id="main">
 
   <!-- Hero: H3 · Foam (bottom-weighted) -->
-  <section class="motion-hero motion-hero-bottom on-navy" style="background-image:url(/assets/brand/gia-foam-poster.jpg);">
+  <section class="motion-hero motion-hero-bottom motion-hero-home on-navy" style="background-image:url(/assets/brand/gia-foam-poster.jpg);">
     <video autoplay muted loop playsinline preload="metadata" poster="/assets/brand/gia-foam-poster.jpg" aria-hidden="true">
       <source src="/assets/brand/gia-foam.mp4" type="video/mp4">
     </video>
     <div class="scrim" aria-hidden="true"></div>
     <div class="hero-copy">
       <div class="rise">
+        <p class="label">The skin progress tracking app</p>
         <h1 class="display hero-xl">Stop guessing.<br><span class="accent-text">Start tracking.</span></h1>
-        <div class="body-lg stack">
-          <p>Take standardized photos, track your skin over time, and get an objective view of whether your skincare routine is actually delivering results.</p>
-          <p>Is your $78 serum <em class="accent-text" style="font-weight:700;">really</em> working, or just working you?</p>
-        </div>
+        <p class="body-lg">Gia is an app that uses AI to track how your skin responds to treatments, and tells you objectively whether your routine is working or if it's time to try something new.</p>
         <div class="btn-row">
           <a href="#waitlist" class="btn btn-primary">Join the waitlist</a>
-          <a href="/survey/" class="btn btn-secondary">Tell us what you want</a>
         </div>
-        <p class="small mt-5"><a href="/story/">Why we built this →</a></p>
       </div>
     </div>
   </section>
 
+  <!-- Tagline -->
+  <section class="tagline-band" aria-label="Tagline">
+    <figure class="card card-tint quote-card">
+      <blockquote class="tagline typed">
+        <span class="sr-only">Is your $78 serum really working, or just working you?</span>
+        <span class="typed-ghost" aria-hidden="true">Is your $78 serum <em>really</em> working, or just working you?</span>
+        <span class="typed-live" aria-hidden="true"></span>
+      </blockquote>
+    </figure>
+  </section>
+
   <!-- How it works -->
-  <section class="section section-white" aria-labelledby="how-title">
+  <section class="section section-white" id="how-it-works" aria-labelledby="how-title">
     <div class="container">
       <div class="section-head">
         <p class="label">How it works</p>
@@ -90,11 +97,43 @@
           <button type="button" class="step-tab" role="tab" aria-selected="false" aria-controls="step-panel" tabindex="-1"><span class="step-dot">5</span><span class="step-name">Stay consistent</span></button>
         </div>
         <div class="card step-panel" id="step-panel" role="tabpanel" aria-live="polite">
+          <button type="button" class="step-arrow step-prev" aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
           <img id="step-icon" src="/assets/brand/icons/gia-anim-pump-bottle.svg" alt="" width="96" height="96">
           <div>
             <p class="label mt-0" id="step-num" style="margin-bottom:0;">Step 1 of 5</p>
             <h3 class="h2" id="step-title">Scan your products</h3>
             <p class="body-lg" id="step-body">Point your camera at the bottle. We log the actives and the start date, so nothing gets fuzzy three months from now.</p>
+          </div>
+          <button type="button" class="step-arrow step-next" aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coming soon: the recommendations engine -->
+  <section class="section section-white" id="coming-soon" aria-labelledby="soon-title" style="padding-top:0;">
+    <div class="container">
+      <div class="card card-tint">
+        <div class="section-head" style="margin-bottom:var(--space-6);">
+          <span class="chip" style="background:var(--surface);">Coming soon</span>
+          <h2 class="h1 mt-4" id="soon-title">Recommendations from <span class="accent-text">real results</span>.</h2>
+          <p class="body-lg">Today, Gia tracks how your skin responds to what you use. Next, we'll use that tracking data to recommend what to try, based on what actually worked for skin like yours, not on ads or influencers.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card point">
+            <div class="num">1</div>
+            <h3 class="h3">You track</h3>
+            <p>Your photos, products and routine build a timeline of what changed and when.</p>
+          </div>
+          <div class="card point">
+            <div class="num">2</div>
+            <h3 class="h3">We learn</h3>
+            <p>Across months of tracking from many people, the model learns which treatments work for which skin.</p>
+          </div>
+          <div class="card point">
+            <div class="num">3</div>
+            <h3 class="h3">You get matched</h3>
+            <p>Gia recommends what to try next, backed by outcomes from people whose skin is like yours.</p>
           </div>
         </div>
       </div>
@@ -213,6 +252,6 @@
   </div>
   <div class="site-footer-base">© 2026 Gia Derma.</div>
 </footer>
-<script src="/assets/site.js?v=2026-12-14c"></script>
+<script src="/assets/site.js?v=2026-12-15k"></script>
 </body>
 </html>

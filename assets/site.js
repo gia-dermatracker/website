@@ -46,7 +46,16 @@
     titleEl.textContent = flowSteps[step].title;
     bodyEl.textContent = flowSteps[step].body;
     iconEl.src = "/assets/brand/icons/" + flowSteps[step].icon;
+    current = step;
+    if (prevBtn) prevBtn.disabled = step === 0;
+    if (nextBtn) nextBtn.disabled = step === flowSteps.length - 1;
   }
+
+  var current = 0;
+  var prevBtn = stepsEl.querySelector(".step-prev");
+  var nextBtn = stepsEl.querySelector(".step-next");
+  if (prevBtn) prevBtn.addEventListener("click", function () { if (current > 0) paint(current - 1); });
+  if (nextBtn) nextBtn.addEventListener("click", function () { if (current < flowSteps.length - 1) paint(current + 1); });
 
   tabs.forEach(function (tab, i) {
     tab.addEventListener("click", function () { paint(i); });
@@ -79,4 +88,54 @@
   nav.querySelectorAll(".site-nav-links a, .btn").forEach(function (a) {
     a.addEventListener("click", function () { set(false); });
   });
+})();
+
+(function () {
+  // Quote card: type the tagline out once it scrolls into view.
+  var card = document.querySelector(".quote-card");
+  if (!card) return;
+  var ghost = card.querySelector(".typed-ghost");
+  var live = card.querySelector(".typed-live");
+  if (!ghost || !live) return;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function showAll() {
+    live.innerHTML = ghost.innerHTML;
+    card.classList.add("typed-done");
+  }
+  if (reduce || !("IntersectionObserver" in window)) { showAll(); return; }
+
+  // Flatten the ghost into [{text, em}] runs so <em> keeps its colour while typing.
+  var runs = [];
+  ghost.childNodes.forEach(function (n) {
+    runs.push({ text: n.textContent, em: n.nodeType === 1 && n.tagName === "EM" });
+  });
+  var caret = document.createElement("span");
+  caret.className = "typed-caret";
+  live.appendChild(caret);
+
+  function type() {
+    var r = 0, i = 0, node = null;
+    (function step() {
+      if (r >= runs.length) { setTimeout(function () { card.classList.add("typed-done"); }, 500); return; }
+      var run = runs[r];
+      if (!node) {
+        var t = document.createTextNode("");
+        if (run.em) { var em = document.createElement("em"); em.appendChild(t); live.insertBefore(em, caret); }
+        else live.insertBefore(t, caret);
+        node = t;
+      }
+      var ch = run.text.charAt(i);
+      node.data += ch;
+      i++;
+      if (i >= run.text.length) { r++; i = 0; node = null; }
+      var delay = /[,?.]/.test(ch) ? 140 : 20 + Math.random() * 20;
+      setTimeout(step, delay);
+    })();
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    if (entries[0].isIntersecting) { io.disconnect(); setTimeout(type, 150); }
+  }, { threshold: 0.6 });
+  io.observe(card);
 })();
